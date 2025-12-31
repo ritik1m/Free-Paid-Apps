@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Login | Ritik Official</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    body {
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: linear-gradient(135deg, #000000, #ffffff);
+    }
+
+    .login-box {
+      background: #111;
+      padding: 30px;
+      width: 320px;
+      border-radius: 12px;
+      text-align: center;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+    }
+
+    .login-box h2 {
+      color: #fff;
+      margin-bottom: 15px;
+    }
+
+    .login-box p {
+      color: #ccc;
+      font-size: 14px;
+      margin-bottom: 15px;
+    }
+
+    .yt-btn {
+      display: inline-block;
+      background: linear-gradient(45deg, red, orange, yellow, green, cyan, blue, violet);
+      color: #000;
+      padding: 10px 15px;
+      border-radius: 25px;
+      text-decoration: none;
+      font-weight: bold;
+      margin-bottom: 20px;
+    }
+
+    .login-box input {
+      width: 100%;
+      padding: 10px;
+      border-radius: 6px;
+      border: none;
+      margin-bottom: 15px;
+      outline: none;
+    }
+
+    .login-box button {
+      width: 100%;
+      padding: 10px;
+      background: #fff;
+      border: none;
+      border-radius: 6px;
+      font-size: 16px;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    .message {
+      margin-top: 10px;
+      font-size: 14px;
+      font-weight: bold;
+    }
+
+    .success {
+      color: #00ff00;
+    }
+
+    .error {
+      color: #ff4d4d;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="login-box">
+    <h2>Login</h2>
+    <p>For the password, watch the video and subscribe to the channel</p>
+
+    <a class="yt-btn" href="https://www.youtube.com/@Ritik_Official_1M" target="_blank">
+      Visit YouTube Channel
+    </a>
+
+    <input type="password" id="password" placeholder="Enter Password" />
+    <button onclick="checkPassword()">Login</button>
+
+    <div id="msg" class="message"></div>
+  </div>
+
+  <script>
+    function checkPassword() {
+      const correctPassword = "Free1234";
+      const inputPass = document.getElementById("password").value;
+      const msg = document.getElementById("msg");
+
+      if (inputPass === correctPassword) {
+        msg.textContent = "Successful Login";
+        msg.className = "message success";
+
+        setTimeout(() => {
+          window.location.href = "next.html";
+        }, 1000);
+      } else {
+        msg.textContent = "Wrong Password";
+        msg.className = "message error";
+      }
+    }
+  </script>
+
+</body>
+</html>
+
+<!-- NEXT PAGE CODE (save as next.html) -->
+<!--
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Welcome</title>
+  <style>
+    body {
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: #000;
+      color: #00ff00;
+      font-size: 28px;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+  </style>
+</head>
+<body>
+  Welcome! Login Successful 
+</body>
+</html>
+-->
